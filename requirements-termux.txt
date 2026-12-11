@@ -1,0 +1,2 @@
+# Untuk Termux / HP: tanpa Playwright, cukup cookie.
+requests>=2.31

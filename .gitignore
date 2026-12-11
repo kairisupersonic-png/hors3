@@ -1,0 +1,7 @@
+.env
+cookie.env
+session/
+runs.log
+perlu_cookie.txt
+__pycache__/
+.venv/
